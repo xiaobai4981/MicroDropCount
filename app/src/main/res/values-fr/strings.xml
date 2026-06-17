@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">DropCount</string>
+    <string name="app_name">Micro DropCount</string>
 
     <!-- General Actions -->
     <string name="action_undo">ANNULER</string>

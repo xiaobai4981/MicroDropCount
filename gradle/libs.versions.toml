@@ -1,5 +1,5 @@
 [versions]
-agp = "9.0.1"
+agp = "8.12.2"
 kotlin = "2.2.10"
 kover = "0.7.5"
 coreKtx = "1.10.1"

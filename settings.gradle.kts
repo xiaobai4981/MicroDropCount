@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DropCount"
+rootProject.name = "MicroDropCount"
 include(":app")
